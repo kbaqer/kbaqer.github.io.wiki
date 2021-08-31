@@ -8,4 +8,4 @@ wiki main text. testing.
 
 # References
 
-* [Glossary page](glossary.md)
+* [Glossary page](#glossary)
