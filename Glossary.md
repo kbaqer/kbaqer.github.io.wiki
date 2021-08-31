@@ -1,5 +1,6 @@
-| Term                | Description |
-| -----------         | ----------- |
-| Confidentiality     | ...       |
-| Integrity           | ...       |
-| Availability        | ...       |
+| Term                      | Description |
+| -----------               | ----------- |
+| Confidentiality           | ...       |
+| Integrity                 | ...       |
+| Availability              | ...       |
+| {local_add}               | ...       |
